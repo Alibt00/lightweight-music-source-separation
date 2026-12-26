@@ -1,0 +1,14 @@
+dataset: dummy              # dummy | musdb (not implemented)
+data_root: ./MUSDB18
+sample_rate: 44100
+channels: 2
+segment_samples: 8192
+targets: [drums, bass, other, vocals]
+
+representation: waveform    # waveform | stft (not implemented)
+estimation: mapping         # mapping | masking
+n_fft: 512
+hop_length: 128
+
+batch_size: 2
+epochs: 1
